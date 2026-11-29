@@ -12,6 +12,9 @@ settings/
 *.map
 *.out
 *.sim
+*.ewd
+*.ewp
+*.ewt
 
 # IAR Project & Debugger Settings (User-specific)
 **/settings/*.crun

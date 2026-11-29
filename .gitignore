@@ -1,0 +1,38 @@
+# IAR Build Directories
+Debug/
+Release/
+settings/
+
+# Compiled Binaries & Object Files
+*.o
+*.obj
+*.bin
+*.elf
+*.hex
+*.map
+*.out
+*.sim
+
+# IAR Project & Debugger Settings (User-specific)
+**/settings/*.crun
+**/settings/*.dbgdt
+**/settings/*.cspy
+**/settings/*.cspy.*
+**/settings/*.xcl
+**/settings/*.dni
+**/settings/*.wsdt
+**/settings/*.wspos
+
+# Debug Executables & Browse Info
+**/Exe/*.sim
+**/Obj/*.pbd
+**/Obj/*.pbd.*
+**/Obj/*.pbi
+**/Obj/*.pbi.*
+
+# Backups, Dependencies & Temp Files
+Backup*
+*.dep
+*.bak
+*.~*
+thumbs.db
